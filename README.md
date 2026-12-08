@@ -2,10 +2,7 @@
 
 Collection pédagogique d'exemples, d'exercices et de projets Python.
 
-> **Maturité : expérimental / apprentissage.** Les dossiers peuvent servir de
-> démonstrations ou de points de départ, mais ne sont pas présentés comme des
-> applications prêtes pour la production. Le niveau de finition est documenté
-> au plus près de chaque projet lorsqu'il dispose de son propre README.
+Chaque dossier est un projet d’apprentissage avec ses propres dépendances. Choisissez un projet dans le tableau, puis suivez son guide. Le README de chaque projet précise son niveau de maturité lorsqu’il est documenté.
 
 ## Projets structurés dans cette collection
 
@@ -13,7 +10,7 @@ Collection pédagogique d'exemples, d'exercices et de projets Python.
 | --- | --- | --- |
 | [`corporate_finance_berk`](corporate_finance_berk/) | Finance d'entreprise | [Guide d'utilisation](corporate_finance_berk/GUIDE_UTILISATION.md) |
 | [`peb`](peb/) | Performance énergétique du bâtiment | [Documentation](peb/README.md) |
-| [`MobilityMap`](MobilityMap/) | Visualisation de données de mobilité | Application Flask du dossier |
+| [`MobilityMap`](MobilityMap/) | Visualisation de données de mobilité | [Guide de l’application Flask](MobilityMap/README.md) |
 | [`PizzaMama`](PizzaMama/) | Application console et API | Scripts du dossier |
 | [`PizzaMamaDjango`](PizzaMamaDjango/) | Application web Django | `manage.py` |
 | [`Design Patterns`](Design%20Patterns/) | Patrons de conception | [Documentation](Design%20Patterns/README.md) |
@@ -49,14 +46,14 @@ dépôts privés et archivés.
 
 ## Exécution
 
-Créez un environnement virtuel dans le dossier du projet concerné, puis
-installez ses dépendances :
+Créez un environnement virtuel dans le dossier du projet concerné, puis activez-le :
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
 ```
+
+Si ce dossier contient un fichier `requirements.txt`, lancez `python -m pip install -r requirements.txt`.
 
 Tous les projets ne possèdent pas encore un fichier `requirements.txt`.
 Reportez-vous au README ou aux imports du dossier sélectionné.
